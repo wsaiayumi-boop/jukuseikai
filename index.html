@@ -673,10 +673,7 @@
         </select>
       </div>
       <div class="field" id="payField" hidden><label>お支払い方法</label>
-        <div class="radios">
-          <label><input type="radio" name="pay" value="card">クレジットカード</label>
-          <label><input type="radio" name="pay" value="bank" id="payBank">銀行振込</label>
-        </div>
+        <p class="muted" style="font-size:14px; margin:6px 0 0">銀行振込(お申し込み確認後、お振込先をご案内いたします)</p>
       </div>
       <div class="field"><label>メッセージ</label><textarea placeholder="ご質問・ご要望など"></textarea></div>
       <button class="btn btn--gold" type="submit" style="justify-self:start">送信する →</button>
@@ -705,7 +702,7 @@
   <div class="shell shell--narrow reveal" style="padding-top:56px">
     <div class="faq">
       <details open><summary><span class="faq__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="4"/><path d="M10.8 10.8 19 19"/><path d="M16 16l2.2 2.2"/><path d="M18 14l2.2 2.2"/></svg></span>入会に条件はありますか?<span class="mk">+</span></summary><div class="a">熟成会員はお申し込み制です。ウイスキー熟成会員は、ウイスキー樽をご購入いただいた方に付帯します。</div></details>
-      <details><summary><span class="faq__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 9.2v5.6"/><path d="M9.4 9.2 12 12.3l2.6-3.1"/><path d="M9.8 12.5h4.4"/><path d="M9.8 14h4.4"/></svg></span>年会費と支払い方法は?<span class="mk">+</span></summary><div class="a">熟成会員は年会費 ¥100,000。クレジットカード、または銀行振込(請求書)にてお支払いいただけます。</div></details>
+      <details><summary><span class="faq__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 9.2v5.6"/><path d="M9.4 9.2 12 12.3l2.6-3.1"/><path d="M9.8 12.5h4.4"/><path d="M9.8 14h4.4"/></svg></span>年会費と支払い方法は?<span class="mk">+</span></summary><div class="a">熟成会員は年会費 ¥100,000。銀行振込にてお支払いいただけます(お振込先はお申し込み確認後にご案内いたします)。</div></details>
       <details><summary><span class="faq__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4.5h8"/><path d="M8 19.5h8"/><path d="M8 4.5C5.5 6.5 5.5 17.5 8 19.5"/><path d="M16 4.5c2.5 2 2.5 13 0 15"/><path d="M5.6 9h12.8"/><path d="M5.6 15h12.8"/></svg></span>ウイスキー熟成会員になるには?<span class="mk">+</span></summary><div class="a">ご自身のウイスキー樽をお持ちいただくことで付帯します。詳しくは瀬戸内アイランドウイスキー公式サイトをご覧ください。</div></details>
       <details><summary><span class="faq__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m15 9-2 4-4 2 2-4z"/></svg></span>どのような活動に参加できますか?<span class="mk">+</span></summary><div class="a">講座のほか、釣り・ゴルフ・スキー・アウトドア・ログハウスなど。飾らない交流の場をご用意しています。</div></details>
       <details><summary><span class="faq__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-13.7 5.6"/><path d="M4 12A8 8 0 0 1 17.7 6.4"/><path d="M18 3.5V7h-3.5"/><path d="M6 20.5V17h3.5"/></svg></span>退会・更新について<span class="mk">+</span></summary><div class="a">更新・退会の条件については、別途ご案内いたします。</div></details>
@@ -820,7 +817,7 @@
         if(enroll){
           if(doneH) doneH.textContent='お申し込みを受け付けました。';
           if(doneP) doneP.textContent='担当者より折り返しご連絡いたします。正式なご案内は、確認メール(法人のお客様は請求書)にてお送りいたします。';
-          if(bankPanel) bankPanel.hidden=!(payBank&&payBank.checked);
+          if(bankPanel) bankPanel.hidden=false;
         } else {
           if(doneH) doneH.textContent='お問い合わせを受け付けました。';
           if(doneP) doneP.textContent='内容を確認のうえ、担当者より順次ご連絡いたします。ご相談は随時承っております。';
